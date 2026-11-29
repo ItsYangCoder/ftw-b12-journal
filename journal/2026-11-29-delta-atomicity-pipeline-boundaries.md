@@ -37,9 +37,9 @@ Use this version only if you want more structure. The basic `entry.md` is enough
 - [ ] Choose one NYC Mobility task and document its transaction boundary: inputs read, table or tables written, processing key, post-write checks, and the safest rerun condition.
 
 ## Git checkpoint
-- [ ] I created or updated a file
-- [ ] I wrote a commit
-- [ ] I pushed my changes
+- [x] I created or updated a file
+- [x] I wrote a commit
+- [x] I pushed my changes
 
 ## Decisions or assumptions (optional)
 - I am using the job graph to reason about task dependencies, not as proof of a November 29 execution.
